@@ -1,0 +1,9 @@
+; Written by install.sh with a random secret (mode 0640, owner asterisk).
+[sipdeck]
+secret=CHANGE_ME
+deny=0.0.0.0/0.0.0.0
+permit=127.0.0.1/255.255.255.255
+; Least privilege: only what SipDeck needs.
+read=system,call,security,reporting,command
+write=system,call,originate,command,reporting
+writetimeout=5000
